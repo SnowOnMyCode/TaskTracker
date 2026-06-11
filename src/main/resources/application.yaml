@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: TaskTracker
+  datasource:
+    url: jdbc:h2:mem:tasktracker
+    driver-class-name: org.h2.Driver
+    username: admin
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+
