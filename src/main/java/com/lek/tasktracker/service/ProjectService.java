@@ -28,7 +28,7 @@ public class ProjectService {
         project.setDescription(description);
         project.setOwner(owner);
 
-        return projectRepository.save(project);
+        return projectRepository.save(project);     //returns the saved entity
     }
 
     public Project getProjectById(Long id){
