@@ -45,6 +45,8 @@ $env:JAVA_HOME="<path-to-jdk-21>"
 
 # macOS / Linux
 JAVA_HOME=<path-to-jdk-21> ./mvnw spring-boot:run
+
+# Or directly from IntelliJ
 ```
 
 The app starts on **http://localhost:8080**.
